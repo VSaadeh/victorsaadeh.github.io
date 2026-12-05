@@ -7,7 +7,7 @@ Xu ERF Research Group (Fall 2026 – Present)
 - Tested factors using a previously validated model to reproduce a real sensor dataset with low error; pursuing publication.
 
 <img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve">
-<img src="Images/CNN.png" alt="CNN Predicted Sensor Curve">
+<img src="Images/CNN.jpg" alt="CNN Predicted Sensor Curve">
 
 [Improving the Capture of Boundary Layer Statistics from Spectral Topography Using CNNs](ProjectPDFs/Victor_Saadeh_Improving_the_Capture_of_Boundary_Layer_Statistics_from_Spectral_Topography_Using_CNNs.pdf) (Spring 2026)
 - Optimized a previously-created CNN model capable of predicting mean (u) and RMS (u’) velocities in turbulent flows.
