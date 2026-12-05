@@ -1,6 +1,6 @@
 # Victor Saadeh
 Experienced Professional, Passionate Academic, Dedicated Learner\
-<img src="Blue_Headshot.jpg" alt="Victor Saadeh Headshot" width="250" height="250">\
+<img src="Images/Blue_Headshot.jpg" alt="Victor Saadeh Headshot" width="250" height="250">\
 [About](About.md)\
 [Professional Experience](ProfExp.md)\
 [Academic Experience](AcExp.md)\
