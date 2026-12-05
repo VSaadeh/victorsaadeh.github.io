@@ -8,3 +8,4 @@ Experienced Professional, Passionate Academic, Dedicated Learner\
 
 Connect With Me:\
 [LinkedIn](https://www.linkedin.com/in/victor-saadeh/)
+[Email](mailto:victor_saadeh99@yahoo.com)
