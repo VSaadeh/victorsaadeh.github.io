@@ -7,9 +7,9 @@ Xu ERF Research Group (Fall 2026 – Present)
 - Tested factors using a previously validated model to reproduce a real sensor dataset with low error; pursuing publication.
 
 <p align = "center">
-<img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve">
-/A CNN's attempt at predicting the downstream NOx sensor curve.
-<img src="Images/CNN.jpg" alt="The CNN's architecture">
+<img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve"><br>
+A CNN's attempt at predicting the downstream NOx sensor curve.
+<img src="Images/CNN.jpg" alt="The CNN's architecture"><br>
 /The CNN's network architecture.  
 </p>
 
