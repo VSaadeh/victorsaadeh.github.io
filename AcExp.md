@@ -10,7 +10,7 @@ Xu ERF Research Group (Fall 2026 – Present)
 <img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve"><br>
 A CNN's attempt at predicting the downstream NOx sensor curve.
 <img src="Images/CNN.jpg" alt="The CNN's architecture"><br>
-/The CNN's network architecture.  
+The CNN's network architecture.  
 </p>
 
 [Improving the Capture of Boundary Layer Statistics from Spectral Topography Using CNNs](ProjectPDFs/Victor_Saadeh_Improving_the_Capture_of_Boundary_Layer_Statistics_from_Spectral_Topography_Using_CNNs.pdf) (Spring 2026)
