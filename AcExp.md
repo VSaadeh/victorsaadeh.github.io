@@ -6,9 +6,11 @@ Xu ERF Research Group (Fall 2026 – Present)
 - Created and compared multiple neural network models to predict pre-exponential factors from sensor curves.
 - Tested factors using a previously validated model to reproduce a real sensor dataset with low error; pursuing publication.
 
-<img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve">
 <p align = "center">
-<img src="Images/CNN.jpg" alt="CNN Predicted Sensor Curve">
+<img src="Images/Example Prediction.png" alt="CNN Predicted Sensor Curve">
+A CNN's attempt at predicting the downstream NOx sensor curve.
+<img src="Images/CNN.jpg" alt="The CNN's architecture">
+The CNN's network architecture.  
 </p>
 
 [Improving the Capture of Boundary Layer Statistics from Spectral Topography Using CNNs](ProjectPDFs/Victor_Saadeh_Improving_the_Capture_of_Boundary_Layer_Statistics_from_Spectral_Topography_Using_CNNs.pdf) (Spring 2026)
