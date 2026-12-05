@@ -7,5 +7,5 @@ Experienced Professional, Passionate Academic, Dedicated Learner\
 [Hobbies and Other Interests](Hobbies.md)
 
 Connect With Me:\
-[LinkedIn](https://www.linkedin.com/in/victor-saadeh/)
+[LinkedIn](https://www.linkedin.com/in/victor-saadeh/)\
 [Email](mailto:victor_saadeh99@yahoo.com)
