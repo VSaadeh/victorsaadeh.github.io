@@ -1,15 +1,15 @@
-Xu ERF Research Group Fall 2026 – Present
+Xu ERF Research Group (Fall 2026 – Present)
 - Investigated the kinetics of plasma-assisted dissociation of CO2 to support the development of an experimental setup.
 - Learned and leveraged computational tools such as Cantera, BOLSIG+, and ChemPlasKin to produce metrics of interest.
 
-Inverse Learning of SCR Kinetics from NOx Sensor Data Using Various Neural Networks Spring 2026
+Inverse Learning of SCR Kinetics from NOx Sensor Data Using Various Neural Networks (Spring 2026)
 - Created and compared multiple neural network models to predict pre-exponential factors from sensor curves.
 - Tested factors using a previously validated model to reproduce a real sensor dataset with low error; pursuing publication.
 
-Improving the Capture of Boundary Layer Statistics from Spectral Topography Using CNNs Spring 2026
+Improving the Capture of Boundary Layer Statistics from Spectral Topography Using CNNs (Spring 2026)
 - Optimized a previously-created CNN model capable of predicting mean (u) and RMS (u’) velocities in turbulent flows.
 - Identified root causes for initial high error, the optimization process, and the parametric study sets used for testing.
 
-Understanding the Behavior of the 1-D Unsteady Advection-Diffusion-Reaction PDE Spring 2025
+Understanding the Behavior of the 1-D Unsteady Advection-Diffusion-Reaction PDE (Spring 2025)
 - Studied the behavior of the 1D unsteady advection-diffusion-reaction PDE and its different components.
 - Leveraged the finite difference method to solve different variations of the equation and documented major observations.
